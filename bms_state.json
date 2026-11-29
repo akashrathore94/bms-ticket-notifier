@@ -108,276 +108,6 @@
       "price": "450.00",
       "status": "0"
     },
-    "PVPU|6369|20261130|RECLINER": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Godzilla Minus Zero (Japanese, IMAX 2D)",
-      "time": "09:30 AM",
-      "date": "20261130",
-      "cat": "RECLINER",
-      "price": "1100.00",
-      "status": "3"
-    },
-    "PVPU|6369|20261130|PICTURE PERFECT": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Godzilla Minus Zero (Japanese, IMAX 2D)",
-      "time": "09:30 AM",
-      "date": "20261130",
-      "cat": "PICTURE PERFECT",
-      "price": "330.00",
-      "status": "3"
-    },
-    "PVPU|6369|20261130|XTRA LEGROOM": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Godzilla Minus Zero (Japanese, IMAX 2D)",
-      "time": "09:30 AM",
-      "date": "20261130",
-      "cat": "XTRA LEGROOM",
-      "price": "330.00",
-      "status": "3"
-    },
-    "PVPU|6369|20261130|SUPERIOR": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Godzilla Minus Zero (Japanese, IMAX 2D)",
-      "time": "09:30 AM",
-      "date": "20261130",
-      "cat": "SUPERIOR",
-      "price": "310.00",
-      "status": "3"
-    },
-    "PVPU|6369|20261130|PRIME": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Godzilla Minus Zero (Japanese, IMAX 2D)",
-      "time": "09:30 AM",
-      "date": "20261130",
-      "cat": "PRIME",
-      "price": "290.00",
-      "status": "3"
-    },
-    "PVPU|6369|20261130|CLASSIC": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Godzilla Minus Zero (Japanese, IMAX 2D)",
-      "time": "09:30 AM",
-      "date": "20261130",
-      "cat": "CLASSIC",
-      "price": "270.00",
-      "status": "3"
-    },
-    "PVPU|6370|20261130|RECLINER": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "12:20 PM",
-      "date": "20261130",
-      "cat": "RECLINER",
-      "price": "1300.00",
-      "status": "3"
-    },
-    "PVPU|6370|20261130|PICTURE PERFECT": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "12:20 PM",
-      "date": "20261130",
-      "cat": "PICTURE PERFECT",
-      "price": "550.00",
-      "status": "1"
-    },
-    "PVPU|6370|20261130|XTRA LEGROOM": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "12:20 PM",
-      "date": "20261130",
-      "cat": "XTRA LEGROOM",
-      "price": "450.00",
-      "status": "3"
-    },
-    "PVPU|6370|20261130|SUPERIOR": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "12:20 PM",
-      "date": "20261130",
-      "cat": "SUPERIOR",
-      "price": "430.00",
-      "status": "3"
-    },
-    "PVPU|6370|20261130|PRIME": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "12:20 PM",
-      "date": "20261130",
-      "cat": "PRIME",
-      "price": "400.00",
-      "status": "3"
-    },
-    "PVPU|6370|20261130|CLASSIC": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "12:20 PM",
-      "date": "20261130",
-      "cat": "CLASSIC",
-      "price": "380.00",
-      "status": "0"
-    },
-    "PVPU|6371|20261130|RECLINER": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Yeh Prem Mol Liya (Hindi, 2D)",
-      "time": "04:05 PM",
-      "date": "20261130",
-      "cat": "RECLINER",
-      "price": "1100.00",
-      "status": "3"
-    },
-    "PVPU|6371|20261130|PICTURE PERFECT": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Yeh Prem Mol Liya (Hindi, 2D)",
-      "time": "04:05 PM",
-      "date": "20261130",
-      "cat": "PICTURE PERFECT",
-      "price": "330.00",
-      "status": "3"
-    },
-    "PVPU|6371|20261130|XTRA LEGROOM": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Yeh Prem Mol Liya (Hindi, 2D)",
-      "time": "04:05 PM",
-      "date": "20261130",
-      "cat": "XTRA LEGROOM",
-      "price": "330.00",
-      "status": "3"
-    },
-    "PVPU|6371|20261130|SUPERIOR": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Yeh Prem Mol Liya (Hindi, 2D)",
-      "time": "04:05 PM",
-      "date": "20261130",
-      "cat": "SUPERIOR",
-      "price": "310.00",
-      "status": "3"
-    },
-    "PVPU|6371|20261130|PRIME": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Yeh Prem Mol Liya (Hindi, 2D)",
-      "time": "04:05 PM",
-      "date": "20261130",
-      "cat": "PRIME",
-      "price": "290.00",
-      "status": "3"
-    },
-    "PVPU|6371|20261130|CLASSIC": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Yeh Prem Mol Liya (Hindi, 2D)",
-      "time": "04:05 PM",
-      "date": "20261130",
-      "cat": "CLASSIC",
-      "price": "270.00",
-      "status": "3"
-    },
-    "PVPU|6372|20261130|RECLINER": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "07:30 PM",
-      "date": "20261130",
-      "cat": "RECLINER",
-      "price": "1400.00",
-      "status": "2"
-    },
-    "PVPU|6372|20261130|PICTURE PERFECT": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "07:30 PM",
-      "date": "20261130",
-      "cat": "PICTURE PERFECT",
-      "price": "590.00",
-      "status": "2"
-    },
-    "PVPU|6372|20261130|XTRA LEGROOM": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "07:30 PM",
-      "date": "20261130",
-      "cat": "XTRA LEGROOM",
-      "price": "500.00",
-      "status": "3"
-    },
-    "PVPU|6372|20261130|SUPERIOR": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "07:30 PM",
-      "date": "20261130",
-      "cat": "SUPERIOR",
-      "price": "480.00",
-      "status": "3"
-    },
-    "PVPU|6372|20261130|PRIME": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "07:30 PM",
-      "date": "20261130",
-      "cat": "PRIME",
-      "price": "460.00",
-      "status": "3"
-    },
-    "PVPU|6372|20261130|CLASSIC": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "07:30 PM",
-      "date": "20261130",
-      "cat": "CLASSIC",
-      "price": "430.00",
-      "status": "1"
-    },
-    "PVPU|6373|20261130|RECLINER": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "11:15 PM",
-      "date": "20261130",
-      "cat": "RECLINER",
-      "price": "1300.00",
-      "status": "3"
-    },
-    "PVPU|6373|20261130|PICTURE PERFECT": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "11:15 PM",
-      "date": "20261130",
-      "cat": "PICTURE PERFECT",
-      "price": "450.00",
-      "status": "3"
-    },
-    "PVPU|6373|20261130|XTRA LEGROOM": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "11:15 PM",
-      "date": "20261130",
-      "cat": "XTRA LEGROOM",
-      "price": "450.00",
-      "status": "3"
-    },
-    "PVPU|6373|20261130|SUPERIOR": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "11:15 PM",
-      "date": "20261130",
-      "cat": "SUPERIOR",
-      "price": "430.00",
-      "status": "3"
-    },
-    "PVPU|6373|20261130|PRIME": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "11:15 PM",
-      "date": "20261130",
-      "cat": "PRIME",
-      "price": "400.00",
-      "status": "3"
-    },
-    "PVPU|6373|20261130|CLASSIC": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Ramayana (Hindi, IMAX 3D)",
-      "time": "11:15 PM",
-      "date": "20261130",
-      "cat": "CLASSIC",
-      "price": "380.00",
-      "status": "0"
-    },
     "PVPU|6374|20261201|RECLINER": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
       "movie": "Godzilla Minus Zero (Japanese, IMAX 2D)",
@@ -916,6 +646,114 @@
       "date": "20261202",
       "cat": "CLASSIC",
       "price": "380.00",
+      "status": "3"
+    },
+    "PVPU|6305|20261216|RECLINER": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "07:35 PM",
+      "date": "20261216",
+      "cat": "RECLINER",
+      "price": "1800.00",
+      "status": "0"
+    },
+    "PVPU|6305|20261216|PICTURE PERFECT": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "07:35 PM",
+      "date": "20261216",
+      "cat": "PICTURE PERFECT",
+      "price": "950.00",
+      "status": "0"
+    },
+    "PVPU|6305|20261216|XTRA LEGROOM": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "07:35 PM",
+      "date": "20261216",
+      "cat": "XTRA LEGROOM",
+      "price": "950.00",
+      "status": "0"
+    },
+    "PVPU|6305|20261216|SUPERIOR": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "07:35 PM",
+      "date": "20261216",
+      "cat": "SUPERIOR",
+      "price": "900.00",
+      "status": "0"
+    },
+    "PVPU|6305|20261216|PRIME": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "07:35 PM",
+      "date": "20261216",
+      "cat": "PRIME",
+      "price": "850.00",
+      "status": "2"
+    },
+    "PVPU|6305|20261216|CLASSIC": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "07:35 PM",
+      "date": "20261216",
+      "cat": "CLASSIC",
+      "price": "700.00",
+      "status": "3"
+    },
+    "PVPU|6306|20261216|RECLINER": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "10:55 PM",
+      "date": "20261216",
+      "cat": "RECLINER",
+      "price": "1700.00",
+      "status": "0"
+    },
+    "PVPU|6306|20261216|PICTURE PERFECT": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "10:55 PM",
+      "date": "20261216",
+      "cat": "PICTURE PERFECT",
+      "price": "950.00",
+      "status": "0"
+    },
+    "PVPU|6306|20261216|XTRA LEGROOM": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "10:55 PM",
+      "date": "20261216",
+      "cat": "XTRA LEGROOM",
+      "price": "950.00",
+      "status": "0"
+    },
+    "PVPU|6306|20261216|SUPERIOR": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "10:55 PM",
+      "date": "20261216",
+      "cat": "SUPERIOR",
+      "price": "900.00",
+      "status": "1"
+    },
+    "PVPU|6306|20261216|PRIME": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "10:55 PM",
+      "date": "20261216",
+      "cat": "PRIME",
+      "price": "750.00",
+      "status": "2"
+    },
+    "PVPU|6306|20261216|CLASSIC": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "10:55 PM",
+      "date": "20261216",
+      "cat": "CLASSIC",
+      "price": "650.00",
       "status": "3"
     },
     "PVPU|6307|20261217|RECLINER": {
@@ -1798,7 +1636,7 @@
       "date": "20261219",
       "cat": "PICTURE PERFECT",
       "price": "950.00",
-      "status": "1"
+      "status": "0"
     },
     "PVPU|6323|20261219|SUPERIOR": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -2140,7 +1978,7 @@
       "date": "20261220",
       "cat": "SUPERIOR",
       "price": "800.00",
-      "status": "2"
+      "status": "3"
     },
     "PVPU|6329|20261220|PRIME": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
