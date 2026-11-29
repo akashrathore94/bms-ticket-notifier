@@ -123,7 +123,7 @@ def parse_bms_url(url):
     path = urlparse(url).path.strip("/")
     parts = path.split("/")
     result = {"event_code": None, "date_code": None,
-              "region_slug": None, "venue_code": None}
+              "region_slug": None, "venue_code": None, "venue_slug": None}
     for p in parts:
         if re.match(r"^ET\d{8,}$", p):
             result["event_code"] = p
@@ -137,6 +137,8 @@ def parse_bms_url(url):
         idx = parts.index("cinemas")
         if idx + 1 < len(parts):
             result["region_slug"] = parts[idx + 1]
+        if idx + 2 < len(parts) and parts[idx + 2] != "buytickets":
+            result["venue_slug"] = parts[idx + 2]
         if "buytickets" in parts:
             b = parts.index("buytickets")
             if b + 1 < len(parts) and not re.match(r"^\d{8}$", parts[b + 1]):
@@ -235,31 +237,66 @@ def _venue_name_from_url(url):
     return ""
 
 
-def fetch_venue(region_slug, venue_code, date_code):
-    """Returns (data, venue_name) or (None, '')."""
-    # The slug segment is cosmetic; BMS redirects to the canonical one.
-    url = (f"https://in.bookmyshow.com/cinemas/{region_slug}/x/"
+VENUE_API_URL = "https://in.bookmyshow.com/api/v2/mobile/showtimes/byvenue"
+IMPERSONATE = ("chrome", "safari", "edge")
+
+
+def _get_with_fallback(url, headers, params=None, label=""):
+    """Try several browser fingerprints; return the first 200 response."""
+    for imp in IMPERSONATE:
+        try:
+            resp = cffi_requests.get(url, impersonate=imp, headers=headers,
+                                     params=params, timeout=20,
+                                     allow_redirects=True)
+        except Exception as e:
+            print(f"  {label} [{imp}] request failed: {e}")
+            continue
+        if resp.status_code == 200:
+            return resp
+        print(f"  {label} [{imp}] HTTP {resp.status_code}")
+    return None
+
+
+def _normalize_venue_json(j):
+    """Turn a raw showtimes-by-venue API response into the page's shape."""
+    if not isinstance(j, dict):
+        return None
+    root = j.get("BookMyShow", j)
+    if not isinstance(root, dict):
+        return None
+    details = root.get("ShowDetails") or []
+    first = details[0] if isinstance(details, list) and details else {}
+    events = (first.get("Event") if isinstance(first, dict) else None) \
+        or root.get("Event") or []
+    if not events and not root.get("ShowDatesArray"):
+        return None
+    return {
+        "ShowDatesArray": root.get("ShowDatesArray") or [],
+        "showDetailsTransformed": {
+            "Event": events,
+            "Venues": (first.get("Venues") if isinstance(first, dict)
+                       else None) or root.get("Venues"),
+        },
+    }
+
+
+def _venue_from_page(region_slug, venue_slug, venue_code, date_code):
+    url = (f"https://in.bookmyshow.com/cinemas/{region_slug}/{venue_slug}/"
            f"buytickets/{venue_code}/{date_code}")
     headers = {
         "Accept": ("text/html,application/xhtml+xml,application/xml;"
                    "q=0.9,*/*;q=0.8"),
-        "Accept-Language": "en-US,en;q=0.9",
+        "Accept-Language": "en-IN,en;q=0.9",
+        "Referer": "https://in.bookmyshow.com/",
+        "Upgrade-Insecure-Requests": "1",
     }
-    try:
-        resp = cffi_requests.get(url, impersonate="chrome", headers=headers,
-                                 timeout=20, allow_redirects=True)
-    except Exception as e:
-        print(f"  Request failed: {e}")
+    resp = _get_with_fallback(url, headers, label="page")
+    if not resp:
         return None, ""
-    if resp.status_code != 200:
-        print(f"  HTTP {resp.status_code} for {url}")
-        return None, ""
-
     state = extract_initial_state(resp.text)
     if not state:
-        print("  ⚠️  Page loaded but no showtime data found in it.")
+        print("  page: loaded but no showtime data found in it")
         return None, ""
-
     queries = (state.get("venueShowtimesFunctionalApi", {})
                     .get("queries", {}))
     q = queries.get(f"getShowtimesByVenue-{venue_code}-{date_code}")
@@ -267,17 +304,61 @@ def fetch_venue(region_slug, venue_code, date_code):
         q = next((v for k, v in queries.items()
                   if k.startswith(f"getShowtimesByVenue-{venue_code}")), None)
     data = (q or {}).get("data") or {}
+    return data, _venue_name_from_url(str(resp.url))
 
-    venue_name = ""
-    sdt = data.get("showDetailsTransformed") or {}
-    venues = sdt.get("Venues") or data.get("Venues")
-    if isinstance(venues, list) and venues:
-        venues = venues[0]
-    if isinstance(venues, dict):
-        venue_name = venues.get("VenueName", "")
-    venue_name = (venue_name or data.get("VenueName", "")
-                  or _venue_name_from_url(str(resp.url)) or venue_code)
-    return data, venue_name
+
+def _venue_from_api(region_slug, venue_slug, venue_code, date_code):
+    region_code, region_slug_r, lat, lon, geohash = resolve_region(region_slug)
+    headers = {
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "en-IN,en;q=0.9",
+        "Referer": (f"https://in.bookmyshow.com/cinemas/{region_slug}/"
+                    f"{venue_slug}/buytickets/{venue_code}/{date_code}"),
+        "x-app-code": "WEB",
+        "x-platform": "WEB", "x-platform-code": "WEB",
+        "x-region-code": region_code,
+        "x-region-slug": region_slug_r,
+        "x-geohash": geohash,
+        "x-latitude": lat,
+        "x-longitude": lon,
+        "x-location-selection": "manual",
+    }
+    params = {"venueCode": venue_code, "dateCode": date_code,
+              "regionCode": region_code}
+    resp = _get_with_fallback(VENUE_API_URL, headers, params, label="api")
+    if not resp:
+        return None, ""
+    try:
+        data = _normalize_venue_json(resp.json())
+    except Exception:
+        data = None
+    if data is None:
+        print("  api: response did not contain showtimes")
+        return None, ""
+    return data, ""
+
+
+def fetch_venue(region_slug, venue_code, date_code, venue_slug="x"):
+    """Returns (data, venue_name) or (None, '').
+    Tries the cinema page first, then the JSON API."""
+    for source, fn in (("page", _venue_from_page), ("api", _venue_from_api)):
+        data, name_hint = fn(region_slug, venue_slug or "x",
+                             venue_code, date_code)
+        if data is not None:
+            print(f"  ✓ {date_code}: loaded via {source}")
+            venue_name = ""
+            sdt = data.get("showDetailsTransformed") or {}
+            venues = sdt.get("Venues") or data.get("Venues")
+            if isinstance(venues, list) and venues:
+                venues = venues[0]
+            if isinstance(venues, dict):
+                venue_name = venues.get("VenueName", "")
+            venue_name = (venue_name or data.get("VenueName", "")
+                          or name_hint
+                          or (venue_slug or "").replace("-", " ").title()
+                          or venue_code)
+            return data, venue_name
+    return None, ""
 
 
 def parse_venue_dates(data):
@@ -788,10 +869,11 @@ def run_venue_mode(parsed):
         print(f"  Watching dates: {requested}")
 
     # First fetch also tells us which dates the cinema has open
-    data, venue_name = fetch_venue(region_slug, venue_code, first)
+    data, venue_name = fetch_venue(region_slug, venue_code, first,
+                                   parsed.get("venue_slug"))
     if data is None:
-        print("  ❌ Could not load the cinema page. If this keeps happening, "
-              "BookMyShow may be blocking GitHub's servers.")
+        print("  ❌ BookMyShow blocked every attempt (page and API). "
+              "It is likely blocking GitHub's servers for cinema lookups.")
         sys.exit(1)
 
     all_dates = parse_venue_dates(data)
@@ -813,7 +895,8 @@ def run_venue_mode(parsed):
     print(f"  Open dates at cinema: {open_dates}")
 
     for dc in more:
-        d, _ = fetch_venue(region_slug, venue_code, dc)
+        d, _ = fetch_venue(region_slug, venue_code, dc,
+                           parsed.get("venue_slug"))
         if d is None:
             print(f"  ⚠️  No data for date {dc}")
             continue
