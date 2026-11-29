@@ -7,7 +7,7 @@
       "date": "20261129",
       "cat": "RECLINER",
       "price": "1600.00",
-      "status": "1"
+      "status": ""
     },
     "PVPU|6368|20261129|PICTURE PERFECT": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -16,7 +16,7 @@
       "date": "20261129",
       "cat": "PICTURE PERFECT",
       "price": "590.00",
-      "status": "0"
+      "status": ""
     },
     "PVPU|6368|20261129|XTRA LEGROOM": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -25,7 +25,7 @@
       "date": "20261129",
       "cat": "XTRA LEGROOM",
       "price": "590.00",
-      "status": "2"
+      "status": ""
     },
     "PVPU|6368|20261129|SUPERIOR": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -33,8 +33,8 @@
       "time": "10:55 PM",
       "date": "20261129",
       "cat": "SUPERIOR",
-      "price": "490.00",
-      "status": "2"
+      "price": "530.00",
+      "status": ""
     },
     "PVPU|6368|20261129|PRIME": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -43,7 +43,7 @@
       "date": "20261129",
       "cat": "PRIME",
       "price": "470.00",
-      "status": "3"
+      "status": ""
     },
     "PVPU|6368|20261129|CLASSIC": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -52,7 +52,7 @@
       "date": "20261129",
       "cat": "CLASSIC",
       "price": "450.00",
-      "status": "0"
+      "status": ""
     },
     "PVPU|6369|20261130|RECLINER": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1303,7 +1303,7 @@
       "date": "20261218",
       "cat": "RECLINER",
       "price": "1600.00",
-      "status": ""
+      "status": "2"
     },
     "PVPU|6313|20261218|PICTURE PERFECT": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1312,7 +1312,7 @@
       "date": "20261218",
       "cat": "PICTURE PERFECT",
       "price": "630.00",
-      "status": ""
+      "status": "0"
     },
     "PVPU|6313|20261218|XTRA LEGROOM": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1321,7 +1321,7 @@
       "date": "20261218",
       "cat": "XTRA LEGROOM",
       "price": "590.00",
-      "status": ""
+      "status": "2"
     },
     "PVPU|6313|20261218|SUPERIOR": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1330,7 +1330,7 @@
       "date": "20261218",
       "cat": "SUPERIOR",
       "price": "510.00",
-      "status": ""
+      "status": "2"
     },
     "PVPU|6313|20261218|PRIME": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1339,7 +1339,7 @@
       "date": "20261218",
       "cat": "PRIME",
       "price": "490.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6313|20261218|CLASSIC": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1348,7 +1348,7 @@
       "date": "20261218",
       "cat": "CLASSIC",
       "price": "470.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6314|20261218|RECLINER": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1357,7 +1357,7 @@
       "date": "20261218",
       "cat": "RECLINER",
       "price": "1700.00",
-      "status": ""
+      "status": "1"
     },
     "PVPU|6314|20261218|PICTURE PERFECT": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1366,7 +1366,7 @@
       "date": "20261218",
       "cat": "PICTURE PERFECT",
       "price": "630.00",
-      "status": ""
+      "status": "0"
     },
     "PVPU|6314|20261218|XTRA LEGROOM": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1375,7 +1375,7 @@
       "date": "20261218",
       "cat": "XTRA LEGROOM",
       "price": "630.00",
-      "status": ""
+      "status": "1"
     },
     "PVPU|6314|20261218|SUPERIOR": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1384,7 +1384,7 @@
       "date": "20261218",
       "cat": "SUPERIOR",
       "price": "570.00",
-      "status": ""
+      "status": "2"
     },
     "PVPU|6314|20261218|PRIME": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1393,7 +1393,7 @@
       "date": "20261218",
       "cat": "PRIME",
       "price": "490.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6314|20261218|CLASSIC": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1402,7 +1402,7 @@
       "date": "20261218",
       "cat": "CLASSIC",
       "price": "470.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6315|20261218|RECLINER": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1411,7 +1411,7 @@
       "date": "20261218",
       "cat": "RECLINER",
       "price": "1700.00",
-      "status": ""
+      "status": "1"
     },
     "PVPU|6315|20261218|PICTURE PERFECT": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1420,7 +1420,7 @@
       "date": "20261218",
       "cat": "PICTURE PERFECT",
       "price": "850.00",
-      "status": ""
+      "status": "0"
     },
     "PVPU|6315|20261218|PRIME": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1429,7 +1429,7 @@
       "date": "20261218",
       "cat": "PRIME",
       "price": "700.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6315|20261218|SUPERIOR": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1438,7 +1438,7 @@
       "date": "20261218",
       "cat": "SUPERIOR",
       "price": "700.00",
-      "status": ""
+      "status": "2"
     },
     "PVPU|6315|20261218|XTRA LEGROOM": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1447,7 +1447,7 @@
       "date": "20261218",
       "cat": "XTRA LEGROOM",
       "price": "700.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6315|20261218|CLASSIC": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1456,7 +1456,7 @@
       "date": "20261218",
       "cat": "CLASSIC",
       "price": "650.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6316|20261218|RECLINER": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1465,7 +1465,7 @@
       "date": "20261218",
       "cat": "RECLINER",
       "price": "1800.00",
-      "status": ""
+      "status": "1"
     },
     "PVPU|6316|20261218|PICTURE PERFECT": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1474,7 +1474,7 @@
       "date": "20261218",
       "cat": "PICTURE PERFECT",
       "price": "950.00",
-      "status": ""
+      "status": "0"
     },
     "PVPU|6316|20261218|SUPERIOR": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1483,7 +1483,7 @@
       "date": "20261218",
       "cat": "SUPERIOR",
       "price": "850.00",
-      "status": ""
+      "status": "2"
     },
     "PVPU|6316|20261218|XTRA LEGROOM": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1492,7 +1492,7 @@
       "date": "20261218",
       "cat": "XTRA LEGROOM",
       "price": "850.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6316|20261218|PRIME": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1501,7 +1501,7 @@
       "date": "20261218",
       "cat": "PRIME",
       "price": "750.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6316|20261218|CLASSIC": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1510,7 +1510,7 @@
       "date": "20261218",
       "cat": "CLASSIC",
       "price": "700.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6317|20261218|RECLINER": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1519,7 +1519,7 @@
       "date": "20261218",
       "cat": "RECLINER",
       "price": "1800.00",
-      "status": ""
+      "status": "1"
     },
     "PVPU|6317|20261218|PICTURE PERFECT": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1528,7 +1528,7 @@
       "date": "20261218",
       "cat": "PICTURE PERFECT",
       "price": "950.00",
-      "status": ""
+      "status": "0"
     },
     "PVPU|6317|20261218|SUPERIOR": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1537,7 +1537,7 @@
       "date": "20261218",
       "cat": "SUPERIOR",
       "price": "850.00",
-      "status": ""
+      "status": "1"
     },
     "PVPU|6317|20261218|XTRA LEGROOM": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1546,7 +1546,7 @@
       "date": "20261218",
       "cat": "XTRA LEGROOM",
       "price": "850.00",
-      "status": ""
+      "status": "2"
     },
     "PVPU|6317|20261218|PRIME": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1555,7 +1555,7 @@
       "date": "20261218",
       "cat": "PRIME",
       "price": "750.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6317|20261218|CLASSIC": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1564,7 +1564,7 @@
       "date": "20261218",
       "cat": "CLASSIC",
       "price": "700.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6318|20261218|RECLINER": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1573,7 +1573,7 @@
       "date": "20261218",
       "cat": "RECLINER",
       "price": "1700.00",
-      "status": ""
+      "status": "1"
     },
     "PVPU|6318|20261218|PICTURE PERFECT": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1582,7 +1582,7 @@
       "date": "20261218",
       "cat": "PICTURE PERFECT",
       "price": "950.00",
-      "status": ""
+      "status": "1"
     },
     "PVPU|6318|20261218|PRIME": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1591,7 +1591,7 @@
       "date": "20261218",
       "cat": "PRIME",
       "price": "700.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6318|20261218|SUPERIOR": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1600,7 +1600,7 @@
       "date": "20261218",
       "cat": "SUPERIOR",
       "price": "700.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6318|20261218|XTRA LEGROOM": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1609,7 +1609,7 @@
       "date": "20261218",
       "cat": "XTRA LEGROOM",
       "price": "700.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6318|20261218|CLASSIC": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -1618,7 +1618,7 @@
       "date": "20261218",
       "cat": "CLASSIC",
       "price": "650.00",
-      "status": ""
+      "status": "3"
     },
     "PVPU|6319|20261219|RECLINER": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
@@ -2070,6 +2070,15 @@
       "price": "850.00",
       "status": "0"
     },
+    "PVPU|6327|20261220|SUPERIOR": {
+      "venue": "PVR IMAX with Laser, Priya: Delhi",
+      "movie": "Dune: Part Three (English, IMAX 2D)",
+      "time": "01:35 PM",
+      "date": "20261220",
+      "cat": "SUPERIOR",
+      "price": "850.00",
+      "status": "1"
+    },
     "PVPU|6327|20261220|XTRA LEGROOM": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
       "movie": "Dune: Part Three (English, IMAX 2D)",
@@ -2077,15 +2086,6 @@
       "date": "20261220",
       "cat": "XTRA LEGROOM",
       "price": "850.00",
-      "status": "1"
-    },
-    "PVPU|6327|20261220|SUPERIOR": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "movie": "Dune: Part Three (English, IMAX 2D)",
-      "time": "01:35 PM",
-      "date": "20261220",
-      "cat": "SUPERIOR",
-      "price": "800.00",
       "status": "1"
     },
     "PVPU|6327|20261220|PRIME": {
@@ -2194,7 +2194,7 @@
       "date": "20261220",
       "cat": "SUPERIOR",
       "price": "800.00",
-      "status": "2"
+      "status": "3"
     },
     "PVPU|6329|20261220|PRIME": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
