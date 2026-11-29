@@ -59,6 +59,8 @@ export RESEND_TO_EMAIL="python@resend.dev"
 uv run main.py
 ```
 
+this commit works for bms_url and theatre
+
 ## Notifications
 
 You'll receive an email when:
