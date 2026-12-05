@@ -1,12 +1,12 @@
 {
   "shows": {},
   "dates": {
-    "20261205": "BOOKABLE",
-    "20261206": "AVAILABLE",
+    "20261206": "BOOKABLE",
     "20261207": "AVAILABLE",
     "20261208": "AVAILABLE",
     "20261209": "AVAILABLE",
     "20261210": "NOT_OPEN",
-    "20261211": "NOT_OPEN"
+    "20261211": "NOT_OPEN",
+    "20261212": "NOT_OPEN"
   }
 }
