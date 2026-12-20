@@ -1,45 +1,5 @@
 {
   "shows": {
-    "PVPU|6463|20261221|Tickets": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "time": "10:15 AM",
-      "date": "20261221",
-      "cat": "Tickets",
-      "price": "0",
-      "status": "2"
-    },
-    "PVPU|6464|20261221|Tickets": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "time": "01:25 PM",
-      "date": "20261221",
-      "cat": "Tickets",
-      "price": "0",
-      "status": "2"
-    },
-    "PVPU|6465|20261221|Tickets": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "time": "04:35 PM",
-      "date": "20261221",
-      "cat": "Tickets",
-      "price": "0",
-      "status": "2"
-    },
-    "PVPU|6466|20261221|Tickets": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "time": "07:45 PM",
-      "date": "20261221",
-      "cat": "Tickets",
-      "price": "0",
-      "status": "2"
-    },
-    "PVPU|6467|20261221|Tickets": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "time": "10:55 PM",
-      "date": "20261221",
-      "cat": "Tickets",
-      "price": "0",
-      "status": "3"
-    },
     "PVPU|6468|20261222|Tickets": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
       "time": "10:15 AM",
