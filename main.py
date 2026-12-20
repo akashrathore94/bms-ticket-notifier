@@ -178,6 +178,8 @@ def fetch_bms(event_code, date_code, region_code, region_slug,
         if resp.status_code == 200:
             return resp.json()
         print(f"  HTTP {resp.status_code}")
+        print(f"  server={resp.headers.get('server')}  cf-ray={resp.headers.get('cf-ray')}")
+        print(f"  body: {resp.text[:300]!r}")
     except Exception as e:
         print(f"  Request failed: {e}")
     return None
