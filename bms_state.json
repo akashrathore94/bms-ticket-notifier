@@ -42,8 +42,8 @@
     }
   },
   "dates": {
-    "20261222": "BOOKABLE",
-    "20261223": "AVAILABLE",
+    "20261222": "AVAILABLE",
+    "20261223": "BOOKABLE",
     "20261224": "NOT_OPEN",
     "20261225": "NOT_OPEN",
     "20261226": "NOT_OPEN",
