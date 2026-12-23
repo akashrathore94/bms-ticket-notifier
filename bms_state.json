@@ -1,13 +1,5 @@
 {
   "shows": {
-    "PVPU|6476|20261223|Tickets": {
-      "venue": "PVR IMAX with Laser, Priya: Delhi",
-      "time": "07:45 PM",
-      "date": "20261223",
-      "cat": "Tickets",
-      "price": "0",
-      "status": "2"
-    },
     "PVPU|6477|20261223|Tickets": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
       "time": "10:55 PM",
@@ -46,7 +38,7 @@
       "date": "20261224",
       "cat": "Tickets",
       "price": "0",
-      "status": "3"
+      "status": "2"
     },
     "PVPU|6482|20261224|Tickets": {
       "venue": "PVR IMAX with Laser, Priya: Delhi",
